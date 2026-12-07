@@ -116,3 +116,7 @@ merupakan artefak overfitting data yang sudah diketahui.
 - Runtime: ~0,08 detik untuk 288 step (batas 300 detik).
 - stderr kosong; exit bersih saat stdin ditutup; baris malformed dijawab hold.
 - Lisensi: MIT (`LICENSE`).
+- Verifikasi grader resmi (`grade-local --driver process`, 7 Des 2026):
+  skor **1.056.588.967.116 pBTC** — identik dengan evaluator lokal sampai ke
+  pBTC; 2 trade (ETH 1, SOL 1, RAY 0); **0 dari 864 keputusan rejected**;
+  L1 regrade "reproduced byte for byte".

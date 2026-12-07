@@ -9,6 +9,8 @@ owner dan nama repo GitHub yang sebenarnya setelah repo dibuat, sebelum submit. 
 
 Volatility Adjusted Breakout bot for make.fun's "BTC Ledger: Trade 3 Assets, Keep the Most BTC" bounty, $50 in USDC. The bot starts with 1.0 BTC of paper money and trades ETH, SOL, and RAY against BTC on 15-minute candles, scored on Final BTC × (1 − Worst Drawdown). See STRATEGY.md for the full strategy, evaluation results, and the honest limitations.
 
+Verified with the official grader (`grade-local`, dev window 1–4 Dec 2026): **score 1.0566 BTC** (final 1.0786 BTC, worst drawdown 2.04%, 2 trades, 0 rejected decisions), deterministic across re-runs.
+
 ## Run it
 
 ```sh
